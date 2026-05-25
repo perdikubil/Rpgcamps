@@ -1,0 +1,6 @@
+{
+  "name": "Camp Buddy Chibi RPG",
+  "description": "A lightweight pseudo-3D RPG featuring cute chibi characters from Camp Buddy, smooth interactive 2.5D combat, leveling systems, and stats persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
